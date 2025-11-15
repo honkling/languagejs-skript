@@ -1,0 +1,40 @@
+body {
+    background-color: oklch(21% 0.006 285.885);
+    width: 100vw;
+    min-height: 100vh;
+}
+
+pre {
+    background-color: oklch(27.4% 0.006 286.033);
+    color: oklch(92.8% 0.006 264.531);
+    border-color: rgb(63, 63, 70);
+    border-radius: 10px;
+    border-width: 1px;
+    margin-top: 1rem;
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+
+.hljs-keyword, .hljs-event {
+    color: oklch(70.7% 0.165 254.624);
+}
+
+.hljs-control {
+    color: oklch(80.175% 0.18575 329.085);
+}
+
+.hljs-variable {
+    color: oklch(82.8% 0.111 230.318);
+}
+
+.hljs-string {
+    color: oklch(90.1% 0.076 70.697);
+}
+
+.hljs-number {
+    color: oklch(92.5% 0.084 155.995);
+}
+
+.hljs-comment {
+    color: oklch(67.751% 0.11034 139.29);
+}

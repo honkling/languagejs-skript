@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/test/index.css">
+</head>
+<body>
+   <pre><code class="language-skript">
+    function welcome(player: player):
+        loop 5 times:
+            send "Hello, world!" to {_player}
+
+    on join:
+        # send welcoming message to our player
+        welcome(player)
+        send "Escaped "" quotes"
+        add 1 to {_variable}
+   </code></pre> 
+</body>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
+<script src="/dist/skript.js"></script>
+<script>
+    hljs.registerLanguage("skript", skript());
+    hljs.highlightAll();
+</script>
+</html>
